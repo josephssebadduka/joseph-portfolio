@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from 'framer-motion';
-import { Download, Github, Linkedin } from 'lucide-react';
+import { Github, Linkedin } from 'lucide-react';
 import { Link } from 'react-scroll';
 
 const Hero = () => {
@@ -32,10 +32,6 @@ const Hero = () => {
                         <Link to="projects" smooth={true} offset={-100} className="px-8 py-3 bg-violet-600 hover:bg-violet-700 text-white rounded-lg font-medium transition-all shadow-lg shadow-violet-600/20 cursor-pointer">
                             View Work
                         </Link>
-                        <a href="/Joseph_Ssebadduka_CV.pdf" download className="px-8 py-3 border border-slate-700 hover:border-violet-500 hover:text-violet-400 text-slate-300 rounded-lg font-medium transition-all flex items-center gap-2 group">
-                            <Download className="w-4 h-4 group-hover:translate-y-1 transition-transform" />
-                            Download CV
-                        </a>
                     </div>
 
                     <div className="flex gap-6" role="list" aria-label="Social profiles">
