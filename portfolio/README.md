@@ -1,24 +1,20 @@
-# 🚀 Shashidhar Naik | Full Stack Software Engineer Portfolio
+# 🚀 SSEBADDUKA JOSEPH | Full Stack Software Engineer Portfolio
 
-## 🌐 [Visit Live Portfolio →](https://shashidhar-portfolio.netlify.app/)
+## 🌐 [Visit Live Portfolio →](https://ssebadduka-joseph-portfolio-8w7r2l9mn-joseph-610e.vercel.app/)
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Next.js](https://img.shields.io/badge/Framework-Next.js%2016-black?style=flat&logo=next.js)](https://nextjs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Styling-Tailwind%20CSS%204-06B6D4?style=flat&logo=tailwindcss)](https://tailwindcss.com/)
 
-A premium, SEO-optimized portfolio website for **Shashidhar Naik**, a Software Engineer II specializing in building scalable enterprise web applications with the **MERN** (MongoDB, Express, React, Node.js) and **MEVN** (Vue.js instead of React) stacks. This portfolio showcases professional experience, open-source contributions, and expertise in modern web technologies including Next.js, TypeScript, and React.
+A premium, SEO-optimized portfolio website for **SSEBADDUKA JOSEPH**, a Software Engineer  specializing in building scalable enterprise web applications with the **MERN** (MongoDB, Express, React, Node.js) and **MEVN** (Vue.js instead of React) stacks. This portfolio showcases professional experience, open-source contributions, and expertise in modern web technologies including Next.js, TypeScript, and React.
 
 ---
 
-## 🎨 Preview
 
-![Shashidhar Naik Portfolio Hero Section](/public/portfolio_hero_section.png)
-
----
 
 ## 👨‍💻 Professional Summary
 
-As a **Software Engineer II** at Cymbeline Innovation Pvt. Ltd, I lead frontend development for high-impact projects like the **Warehouse Management System (WMS)** for clients like **Panasonic**. My focus is on creating high-performance, user-centric interfaces and architecting robust full-stack solutions.
+As a **Software Engineer ** , I lead frontend and back end development for high-impact projects like the **GATE PASS , AFROBUY ** for clients like **Wava Muno**. My focus is on creating high-performance, user-centric interfaces and architecting robust full-stack solutions.
 
 ### Key Expertise:
 - **Frontend Architecture**: React 19, Next.js 16, TypeScript, Tailwind CSS 4.
@@ -48,24 +44,6 @@ As a **Software Engineer II** at Cymbeline Innovation Pvt. Ltd, I lead frontend 
 | **Icons** | Lucide React |
 | **Form/Scroll** | React Hook Form, React Scroll |
 
----
-
-## 📦 Open Source Contributions
-
-I actively contribute to the developer community through open-source NPM packages:
-
-### Published Packages
-
-| Package | Description | Downloads | NPM Link |
-| :--- | :--- | :--- | :--- |
-| **qrlayout-core** | Core logic library for QR layout generation with TypeScript | 2,700+ | [View Package](https://www.npmjs.com/package/qrlayout-core) |
-| **qrlayout-ui** | Framework-agnostic UI components for QR layout designer | 1,800+ | [View Package](https://www.npmjs.com/package/qrlayout-ui) |
-| **env-drift-check** | CLI tool to detect drift between .env files | 1,600+ | [View Package](https://www.npmjs.com/package/env-drift-check) |
-
-**Total Downloads**: 6,000+ across all packages  
-
-
----
 
 ## 📂 Project Architecture
 
@@ -92,7 +70,7 @@ src/
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/shashi089/portfolio.git
+   git clone https://github.com/josephssebadduka/joseph-portfolio.git
    cd portfolio
    ```
 
@@ -113,21 +91,20 @@ src/
 
 ---
 
-## 🌍 Deployment (Netlify)
+## 🌍 Deployment (Vercel)
 
 This project uses **Static Export** (`output: 'export'`) for maximum performance and SEO.
 
 1. Run `npm run build`.
-2. Deploy the `out/` directory to **Netlify** (via GitHub integration or CLI).
+2. Deploy the `porfolio` directory to **Vercel** (via GitHub integration or CLI).
 
 ---
 
 ## 🔗 Connect with Me
 
-- **LinkedIn**: [Shashidhar Naik](https://www.linkedin.com/in/shashidhar-naik-aab5b512a/)
-- **GitHub**: [@shashi089](https://github.com/shashi089)
-- **NPM**: [@shashidharlbs](https://www.npmjs.com/~shashidharlbs)
-- **Portfolio**: [shashidhar-portfolio.netlify.app](https://shashidhar-portfolio.netlify.app/)
+- **LinkedIn**:www.linkedin.com/in/ssebadduka-joseph-900b4b358
+- **GitHub**: https://github.com/josephssebadduka
+- **Portfolio**:https://ssebadduka-joseph-portfolio-8w7r2l9mn-joseph-610e.vercel.app/
 
 ---
 
